@@ -113,4 +113,4 @@ Xacereum's growth strategy relies heavily on establishing robust institutional p
   - Proprietary Xacereum Layer-1 Testnet, Real World Assets (RWA) integration, AI-driven tools.
 
 ---
-*For more information, please visit [Xacereum.com](https://www.xacereum.com).*
+*For more information, please visit [Xacereum.com](https://www.xacereum.com) or contact us at [support@xacereum.com](mailto:support@xacereum.com).*
