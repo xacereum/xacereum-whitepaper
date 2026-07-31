@@ -30,8 +30,16 @@ Xacereum is designed in a completely **Community-Driven** and decentralized stru
 
 Xacereum (XAC) has a completely fixed supply model. No planned token burn mechanism will be implemented by the project. However, users who wish to do so can remove their tokens from circulation by sending them to a Null (Burn) Address.
 
+- **Token Name:** Xacereum
+- **Ticker:** $XAC
+- **Network:** BNB Chain (BEP-20)
 - **Total Supply:** 13,060,694,016 XAC
-- **Network:** BSC (BEP-20 Standard)
+
+> **Official Contract Address:**
+> ```text
+> 0x0930b13206F0bCc0192Afc9d7bF89d40b7A7AA25
+> ```
+> <a href="https://bscscan.com/token/0x0930b13206F0bCc0192Afc9d7bF89d40b7A7AA25">View on BscScan ↗</a>
 
 ### Use of Raised Funds
 - **45%** - Liquidity (DEX)
